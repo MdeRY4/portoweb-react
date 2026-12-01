@@ -1,0 +1,499 @@
+/* ============================================================
+   MATHEY — SPACE PORTFOLIO
+   Responsive Styles
+   ============================================================ */
+
+/* ===== TABLET (max-width: 1024px) ===== */
+@media (max-width: 1024px) {
+    .hero-container {
+        grid-template-columns: 1fr;
+        gap: 3rem;
+        text-align: center;
+    }
+
+    .hero-content {
+        order: 2;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .hero-visual {
+        order: 1;
+    }
+
+    .hero-title {
+        align-items: center;
+    }
+
+    .hero-now,
+    .hero-tags {
+        justify-content: center;
+    }
+
+    .hero-description {
+        max-width: 100%;
+    }
+
+    .hero-buttons {
+        justify-content: center;
+    }
+
+    .hero-stats {
+        justify-content: center;
+    }
+
+    .about-grid {
+        grid-template-columns: 1fr;
+        gap: 2.5rem;
+    }
+
+    .about-sticky-col {
+        position: static;
+        max-width: 360px;
+        margin: 0 auto;
+        width: 100%;
+    }
+
+    .bento-row-top {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .bento-focus {
+        grid-column: span 2;
+    }
+
+    .tech-tiles-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .stack-pills-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 1.25rem;
+    }
+
+    .contact-grid {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+    }
+
+    .projects-grid {
+        grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    }
+}
+
+/* ===== MOBILE & TABLET NAVBAR (max-width: 920px) ===== */
+@media (max-width: 920px) {
+    /* Navigation — floating circular action buttons (theme + hamburger) at top-right */
+    .navbar,
+    .navbar.scrolled {
+        top: 1.1rem;
+        right: 1.1rem;
+        left: auto;
+        transform: none;
+        width: auto;
+        max-width: none;
+    }
+
+    .nav-container,
+    .navbar.scrolled .nav-container {
+        background: transparent;
+        border: none;
+        box-shadow: none;
+        backdrop-filter: none;
+        -webkit-backdrop-filter: none;
+        padding: 0;
+        gap: 0;
+    }
+
+    .nav-logo-icon,
+    .nav-divider,
+    .nav-links {
+        display: none;
+    }
+
+    .nav-actions {
+        gap: 0.65rem;
+    }
+
+    .theme-toggle {
+        width: 44px;
+        height: 44px;
+        background: rgba(10, 20, 32, 0.72);
+        backdrop-filter: blur(16px);
+        -webkit-backdrop-filter: blur(16px);
+        border: 1px solid rgba(148, 210, 235, 0.18);
+        box-shadow: 0 4px 20px rgba(0, 0, 0, 0.45);
+    }
+
+    .theme-toggle .theme-icon {
+        width: 18px;
+        height: 18px;
+    }
+
+    .mobile-toggle {
+        display: flex;
+    }
+
+    html[data-theme="light"] .theme-toggle,
+    html[data-theme="light"] .mobile-toggle {
+        background: rgba(255, 255, 255, 0.85);
+        border-color: rgba(15, 45, 70, 0.14);
+        box-shadow: 0 4px 16px rgba(15, 45, 70, 0.1);
+    }
+}
+
+/* ===== MOBILE LARGE (max-width: 768px) ===== */
+@media (max-width: 768px) {
+    :root {
+        --section-padding: 5rem 0;
+    }
+
+    /* Hero */
+    .hero-section {
+        min-height: auto;
+        padding-top: 6.5rem;
+        padding-bottom: 1.5rem;
+    }
+
+    .cosmic-ribbons {
+        height: 120px;
+        margin-top: 1.5rem;
+    }
+
+    .ribbon-dark {
+        transform: translateY(-50%) rotate(4.2deg);
+    }
+
+    .ribbon-aurora {
+        transform: translateY(-50%) rotate(-4.2deg);
+    }
+
+    .ribbon-track {
+        padding: 0.65rem 0;
+    }
+
+    .ribbon-item {
+        font-size: 0.78rem;
+        padding: 0 1.25rem;
+    }
+
+    .ribbon-constellation {
+        width: 48px;
+        height: 19px;
+        margin: 0 0.2rem;
+    }
+
+    .hero-container {
+        gap: 2rem;
+    }
+
+    .astronaut-wrapper {
+        width: 250px;
+        height: 250px;
+    }
+
+    .avatar-inner {
+        width: 108px;
+        height: 108px;
+    }
+
+    .aries-emblem {
+        width: 84px;
+        height: 84px;
+    }
+
+    .hero-title .hero-greeting {
+        font-size: 1.7rem;
+    }
+
+    .hero-name-highlight {
+        font-size: 2.4rem !important;
+        border-radius: 11px;
+    }
+
+    .hero-tagline {
+        font-size: 1.2rem !important;
+    }
+
+    .hero-now {
+        font-size: 0.82rem;
+    }
+
+    .hero-tags {
+        gap: 0.45rem;
+    }
+
+    /* Skills */
+    .bento-row-top,
+    .bento-row-bottom {
+        grid-template-columns: 1fr;
+    }
+
+    .bento-focus {
+        grid-column: span 1;
+    }
+
+    .tech-tiles-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .stack-pills-grid {
+        grid-template-columns: 1fr;
+    }
+
+    /* Projects */
+    .projects-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .project-filters {
+        gap: 0.3rem;
+    }
+
+    .filter-btn {
+        padding: 0.4rem 1rem;
+        font-size: 0.85rem;
+    }
+
+    /* About */
+    .about-meta-grid {
+        grid-template-columns: 1fr;
+        gap: 1rem;
+    }
+
+    .about-meta-item:nth-last-child(-n+2) {
+        padding-bottom: 0.75rem;
+        border-bottom: 1px solid rgba(148, 210, 235, 0.08);
+    }
+
+    .about-meta-item:last-child {
+        padding-bottom: 0;
+        border-bottom: none;
+    }
+
+    /* Timeline */
+    .timeline {
+        padding-left: 30px;
+    }
+
+    .timeline-marker {
+        left: -30px;
+    }
+
+    .timeline-item {
+        padding-left: 1rem;
+    }
+
+    /* Section Headers */
+    .section-title {
+        font-size: 1.8rem;
+    }
+
+    .section-subtitle {
+        font-size: 0.95rem;
+    }
+
+    /* Contact Form */
+    .contact-form-wrapper {
+        padding: 1.5rem;
+    }
+
+    /* Footer */
+    .footer-bottom {
+        font-size: 0.75rem;
+    }
+
+    /* Scroll Indicator */
+    .scroll-indicator {
+        display: none;
+    }
+
+    /* Cursor glow - disable on touch */
+    .cursor-glow {
+        display: none;
+    }
+}
+
+/* ===== MOBILE SMALL (max-width: 480px) ===== */
+@media (max-width: 480px) {
+    :root {
+        --section-padding: 4rem 0;
+    }
+
+    .section-container,
+    .hero-container,
+    .footer-container {
+        padding: 0 1rem;
+    }
+
+    .hero-section {
+        padding-top: 6rem;
+    }
+
+    .hero-title .hero-greeting {
+        font-size: 1.45rem;
+    }
+
+    .hero-name-highlight {
+        font-size: 2rem !important;
+    }
+
+    .hero-tagline {
+        font-size: 1.08rem !important;
+    }
+
+    .hero-description {
+        font-size: 0.95rem;
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+        width: 100%;
+    }
+
+    .btn {
+        width: 100%;
+        justify-content: center;
+    }
+
+    .hero-tags {
+        gap: 0.4rem;
+    }
+
+    .astronaut-wrapper {
+        width: 200px;
+        height: 200px;
+    }
+
+    .avatar-inner {
+        width: 86px;
+        height: 86px;
+    }
+
+    .aries-emblem {
+        width: 68px;
+        height: 68px;
+    }
+
+    .terminal-body {
+        font-size: 0.75rem;
+        padding: 1rem;
+    }
+
+    .terminal-output {
+        font-size: 0.8rem;
+    }
+
+    .section-title {
+        font-size: 1.5rem;
+    }
+
+    .section-tag {
+        font-size: 0.75rem;
+    }
+
+    .card-title {
+        font-size: 1.1rem;
+    }
+
+    .card-desc {
+        font-size: 0.85rem;
+    }
+
+    .timeline-content {
+        padding: 1rem;
+    }
+
+    .social-links {
+        flex-wrap: wrap;
+    }
+
+    /* Back to top - closer to edge */
+    .back-to-top {
+        bottom: 1rem;
+        right: 1rem;
+        width: 38px;
+        height: 38px;
+    }
+}
+
+/* ===== ULTRA WIDE (min-width: 1600px) ===== */
+@media (min-width: 1600px) {
+    :root {
+        --container-width: 1400px;
+    }
+
+    .hero-container {
+        gap: 6rem;
+    }
+
+    .astronaut-wrapper {
+        width: 450px;
+        height: 450px;
+    }
+
+    .avatar-inner {
+        width: 168px;
+        height: 168px;
+    }
+
+    .aries-emblem {
+        width: 132px;
+        height: 132px;
+    }
+}
+
+/* ===== LANDSCAPE MOBILE FIX ===== */
+@media (max-height: 500px) and (orientation: landscape) {
+    .hero-section {
+        min-height: auto;
+        padding: 6rem 0 3rem;
+    }
+
+    .hero-container {
+        grid-template-columns: 1.5fr 1fr;
+    }
+
+    .hero-visual {
+        order: 2;
+    }
+
+    .hero-content {
+        order: 1;
+        text-align: left;
+        align-items: flex-start;
+    }
+
+    .scroll-indicator {
+        display: none;
+    }
+}
+
+/* ===== PRINT ===== */
+@media print {
+
+    .cosmos-bg,
+    .cursor-glow,
+    .scroll-progress,
+    .navbar,
+    .back-to-top,
+    .mobile-menu-overlay,
+    .aurora-mist {
+        display: none !important;
+    }
+
+    body {
+        background: white;
+        color: #111;
+    }
+
+    .section {
+        page-break-inside: avoid;
+    }
+
+    .gradient-text {
+        -webkit-text-fill-color: #333;
+        background: none;
+    }
+}
